@@ -1,10 +1,12 @@
 from ex0 import FlameFactory, AquaFactory
+from ex0.creature import CreatureFactory
 from ex1 import HealingCreatureFactory, TransformCreatureFactory
 from ex2 import NormalStrategy, DefensiveStrategy, AggressiveStrategy
 from ex2 import InvalidBattleError
+from ex2.base_strategy import BattleStrategy
 
 
-def battle(opponents: list) -> None:
+def battle(opponents: list[tuple[CreatureFactory, BattleStrategy]]) -> None:
     print("*** Tournament ***")
     print(f"{len(opponents)} opponents involved")
 
@@ -55,5 +57,6 @@ if __name__ == "__main__":
     print("\nTournament 2 (multiple)")
     opponents = [(aqua_f, normal), (healing_f, defensive),
                  (transform_f, aggressive)]
-    print("[(aqua_f, normal), (healing_f, defensive), (transform_f, aggressive)]")
+    print("[(aqua_f, normal), (healing_f, defensive), \
+    (transform_f, aggressive)]")
     battle(opponents)
