@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=600&lines=Python+Learning+Path;42+curriculum;70%2B+Ejercicios+Progresivos" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=3FB950&center=true&vCenter=true&width=600&lines=Python+Learning+Path;42+curriculum;50%2B+Ejercicios+Progresivos" alt="Typing SVG" />
 
 <br/>
 
@@ -84,7 +84,7 @@ Introducción a la Programación Orientada a Objetos. Clase `Plant` con atributo
 | `ft_plant_types.py` | Herencia y jerarquía de tipos |
 | `ft_garden_analytics.py` | Análisis estadístico, clases anidadas |
 
-📖 [README detallado de PM01](pm01/README.md)
+📖 [README detallado de PM01](pm01/README_pm01.md)
 
 </details>
 
@@ -106,7 +106,7 @@ Control de flujo ante errores. Desde `try/except` básico hasta jerarquías de e
 | `ft_raise_errors.py` | Lanzar y propagar excepciones |
 | `ft_garden_management.py` | Sistema completo con excepciones custom |
 
-📖 [README detallado de PM02](pm02/README.md)
+📖 [README detallado de PM02](pm02/README_pm02.md)
 
 </details>
 
@@ -129,7 +129,7 @@ Diccionarios, conjuntos y colecciones avanzadas. Generadores y argumentos CLI co
 | `ft_data_stream.py` | Generadores con `yield` |
 | `ft_data_alchemist.py` | List/dict comprehensions |
 
-📖 [README detallado de PM03](pm03/README.md)
+📖 [README detallado de PM03](pm03/README_pm03.md)
 
 </details>
 
@@ -149,7 +149,7 @@ Lectura, escritura y transformación de archivos. Gestión segura de recursos co
 | `ft_stream_management.py` | `sys.stdin/stdout/stderr` |
 | `ft_vault_security.py` | `with` statement obligatorio |
 
-📖 [README detallado de PM04](pm04/README.md)
+📖 [README detallado de PM04](pm04/README_pm04.md)
 
 </details>
 
@@ -168,7 +168,7 @@ El módulo `abc` para definir interfaces. Despacho polimórfico con un pipeline 
 | `data_stream.py` | `DataStream` enruta datos al procesador correcto |
 | `data_pipeline.py` | Pipeline completo + `Protocol` para plugins |
 
-📖 [README detallado de PM05](pm05/README.md)
+📖 [README detallado de PM05](pm05/README_pm05.md)
 
 </details>
 
@@ -177,7 +177,7 @@ El módulo `abc` para definir interfaces. Despacho polimórfico con un pipeline 
 ## PM07 — Patrones de Diseño
 
 <details>
-<summary><b>13 ejercicios · click para expandir</b></summary>
+<summary><b>3 ejercicios · click para expandir</b></summary>
 
 El módulo más avanzado del Common Core. Implementa tres patrones clásicos con un sistema de criaturas y batallas.
 
@@ -206,7 +206,7 @@ creature.set_strategy(DefensiveStrategy())
 creature.execute()   # cura y defiende
 ```
 
-📖 [README detallado de PM07](pm07/README.md)
+📖 [README detallado de PM07](pm07/README_pm07.md)
 
 </details>
 
@@ -225,7 +225,7 @@ Gestión de entornos virtuales, paquetes externos y configuración segura de sec
 | `loading.py` | `pandas`, `numpy`, `matplotlib` + `poetry` vs `pip` |
 | `oracle.py` | Variables de entorno con `python-dotenv` y `logging` |
 
-📖 [README detallado de PM08](pm08/README.md)
+📖 [README detallado de PM08](pm08/README_pm08.md)
 
 </details>
 
@@ -244,7 +244,7 @@ Validación declarativa de datos con Pydantic v2. Modelos, campos con constraint
 | `alien_contact.py` | `Enum`, `Optional`, `model_validator` |
 | `space_crew.py` | Modelos anidados, listas validadas, reglas complejas |
 
-📖 [README detallado de PM09](pm09/README.md)
+📖 [README detallado de PM09](pm09/README_pm09.md)
 
 </details>
 
@@ -265,7 +265,7 @@ El cierre del Common Core. Programación funcional completa: lambdas, closures, 
 | `functools_artifacts.py` | `reduce`, `partial`, `lru_cache`, `singledispatch` |
 | `decorador_mastery.py` | Decoradores con y sin argumentos, `@wraps` |
 
-📖 [README detallado de PM10](pm10/README.md)
+📖 [README detallado de PM10](pm10/README_pm10.md)
 
 </details>
 
@@ -281,8 +281,43 @@ El cierre del Common Core. Programación funcional completa: lambdas, closures, 
 
 ---
 
+## Estructura y uso
+
+```
+.
+├── pm00/  ...  pm10/      # Un directorio por módulo (no hay pm06)
+│   ├── README_pmXX.md     # Teoría y explicación del módulo (pm00/README.md en PM00)
+│   └── exN/               # Un directorio por ejercicio
+```
+
+Cada ejercicio es un script independiente:
+
+```bash
+git clone https://github.com/0xARCOS/Python.git
+cd Python
+python3 pm00/ex0/ft_hello_garden.py
+```
+
+Para PM08 y PM09, crea antes un entorno virtual e instala sus dependencias:
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r pm08/ex1/requirements.txt python-dotenv   # PM08
+pip install "pydantic>=2.0"                # PM09
+```
+
+En `pm08/ex2/` copia `.env.example` a `.env` y rellena tus valores; `.env` está en `.gitignore`.
+
+---
+
+## Autor
+
+Ariel Arcos — [@0xARCOS](https://github.com/0xARCOS)
+
+---
+
 <div align="center">
 
-**70+ ejercicios · 10 módulos · Common Core completo**
+**50+ ejercicios · 10 módulos · Common Core completo**
 
 </div>
