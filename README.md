@@ -17,6 +17,27 @@
 
 ---
 
+## 🐉 Míralo funcionando
+
+Descarga [`docs/index.html`](docs/index.html) y ábrelo en el navegador. Elige dos criaturas del módulo
+[PM07](#pm07--patrones-de-diseño), dales una orden y míralas combatir. Si a una le toca una orden que no sabe cumplir,
+el torneo se detiene, igual que en el código.
+
+Los 144 combates posibles salen de ejecutar el `battle()` de `pm07/tournament.py`, sin cambios. Esta versión visual está
+hecha con ayuda de IA para enseñar el proyecto: **no es la entregada en 42 Madrid**.
+
+```bash
+python3 showcase/build.py   # repite los combates y regenera la página
+```
+
+Si cambias la escena (`showcase/world.js`), hay que volver a empaquetarla antes (three.js 0.188.0, licencia MIT):
+
+```bash
+npm install --no-save three@0.188.0 esbuild && npx esbuild showcase/world.js --bundle --minify --format=iife --global-name=Arena --outfile=showcase/world.bundle.js
+```
+
+---
+
 ## 📚 Índice de Módulos
 
 | Módulo | Tema | Conceptos clave |
